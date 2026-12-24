@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veltrix POS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>VELTRIX POS</h1>
+        <p>Sistema de punto de venta</p>
+    </header>
+
+    <main>
+        <section class="bienvenida">
+            <h2>¡Bienvenido a Veltrix!</h2>
+            <p>Tu tienda, tu negocio, tu control.</p>
+            <button onclick="mostrarMensaje()">Comenzar</button>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
